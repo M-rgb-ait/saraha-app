@@ -1,0 +1,43 @@
+{
+  "name": "sochal-app",
+  "version": "1.0.0",
+  "main": "dist/main.js",
+  "scripts": {
+    "start:dev": "concurrently \"tsc --watch\" \"node --watch --env-file=.env .\" "
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": "",
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.1.0",
+    "@types/node": "^25.6.0",
+    "@types/nodemailer": "^8.0.0",
+    "concurrently": "^9.2.1"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1045.0",
+    "@aws-sdk/lib-storage": "^3.1053.0",
+    "@aws-sdk/s3-request-presigner": "^3.1053.0",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "firebase-admin": "^13.9.0",
+    "graphql-http": "^1.22.4",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.4.1",
+    "multer": "^2.1.1",
+    "node-mailjet": "^6.0.11",
+    "nodemailer": "^8.0.5",
+    "redis": "^5.12.1",
+    "reflect-metadata": "^0.2.2",
+    "socket.io": "^4.8.3",
+    "tsyringe": "^4.10.0",
+    "zod": "^4.3.6"
+  }
+}

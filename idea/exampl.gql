@@ -1,0 +1,19 @@
+query {
+  user {
+    id
+    name
+    email
+    phonenumber
+    password
+    age
+    isEmailVerified
+  }
+}
+mutation {
+  addPost(title: "post1", attachments: ["url1",:url2"], userId:"76653476587346578"){
+    _id
+    title
+    attachments
+    userId
+  }
+}
